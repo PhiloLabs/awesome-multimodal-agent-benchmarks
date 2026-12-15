@@ -30,6 +30,7 @@ A benchmark qualifies if it evaluates **agents that operate over multimodal inpu
 - [Mobile / Android Agents](#mobile--android-agents)
 - [Embodied & Robotic Agents](#embodied--robotic-agents)
 - [Video Understanding Agents](#video-understanding-agents)
+- [Video Editing & Production Agents](#video-editing--production-agents)
 - [Document & Multimodal Reasoning Agents](#document--multimodal-reasoning-agents)
 - [General-Purpose Multimodal Agent Suites](#general-purpose-multimodal-agent-suites)
 - [Tool-Use & Function-Calling (Multimodal)](#tool-use--function-calling-multimodal)
@@ -117,6 +118,17 @@ The most-cited / most-used benchmarks at a glance. Sizes are approximate.
 - [Video-MME (agentic subset)](https://arxiv.org/abs/2405.21075) — Used as a probe for tool-using video agents; full set is QA, agentic systems are the standard SOTA. `paper` `leaderboard`
 
 > Note: pure video-QA (EgoSchema, MVBench, Video-MME used statically) is *excluded* per the criteria above; entries here are commonly run with agentic frame-selection / retrieval pipelines.
+
+## Video Editing & Production Agents
+
+- [AgenticVBench Pro](https://arxiv.org/abs/2612.14340) — 53 post-production tasks in CapCut, Resolve, Premiere Pro, Kdenlive or no app. `paper` `code` `leaderboard`
+- [FrontierVideo](https://arxiv.org/abs/2611.39988) — 100 video production tasks for coding agents, graded on editable projects. `paper`
+- [StudioBench](https://arxiv.org/abs/2611.28902) — 160 end-to-end audiovisual creation tasks across eight genres. `paper`
+- [VEDIT-Bench](https://arxiv.org/abs/2611.38660) — 678 programmatic video editing tasks from a rendered video and an instruction. `paper`
+- [VibeVideoBench](https://arxiv.org/abs/2610.35864) — 239 code-driven video creation tasks in English and Chinese. `paper`
+- [Timeline-Bench](https://arxiv.org/abs/2609.35143) — 56 video editing tasks from raw footage to a finished video. `paper` `code`
+- [AgenticVBench](https://arxiv.org/abs/2605.27705) — 100 command-line video post-production tasks in four families. `paper` `code` `leaderboard`
+- [CutVerse](https://arxiv.org/abs/2605.19484) — 186 GUI tasks across 7 professional media editing apps. `paper`
 
 ## Document & Multimodal Reasoning Agents
 
