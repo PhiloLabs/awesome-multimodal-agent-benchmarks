@@ -67,6 +67,7 @@ The most-cited / most-used benchmarks at a glance. Sizes are approximate.
 ## GUI & Computer-Use Agents
 
 - [Next-Gen CAPTCHAs](https://arxiv.org/abs/2602.09012) — Evaluates GUI agents on interactive CAPTCHAs. `paper` `code`
+- [TickCUA Boards](https://arxiv.org/abs/2612.44286) — Timed clicks after list reordering. `paper` `code` `dataset`
 - [OSWorld-Human](https://arxiv.org/abs/2506.16042) — Gold human trajectories for every OSWorld task; measures agent step-efficiency. `paper` `code`
 - [OSWorld-G / Jedi](https://arxiv.org/abs/2505.13227) — Fine-grained GUI grounding suite (564 samples) paired with the Jedi training set. `paper` `code`
 - [ScreenSpot-Pro](https://arxiv.org/abs/2504.07981) — High-res professional GUI grounding across 23 pro apps, 5 domains, 3 OSes. `paper` `code`
@@ -144,6 +145,7 @@ The most-cited / most-used benchmarks at a glance. Sizes are approximate.
 
 ## Tool-Use & Function-Calling (Multimodal)
 
+- [AICC Bench](https://arxiv.org/abs/2612.30293) — Search decisions and timed spoken answers. `paper` `code` `dataset`
 - [M3-Bench](https://arxiv.org/abs/2511.17729) — Multi-modal, multi-hop, multi-threaded tool-using MLLM agent benchmark. `paper`
 - [GTA](https://arxiv.org/abs/2407.08713) — 229 real user queries with image attachments; tool + step choices are implicit. `paper` `code` `leaderboard`
 - [m&m's](https://arxiv.org/abs/2403.11085) — Tool-use benchmark with 4k+ multi-step plans across 33 tools (vision, audio, text). `paper` `code`
