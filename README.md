@@ -104,6 +104,7 @@ The most-cited / most-used benchmarks at a glance. Sizes are approximate.
 
 ## Embodied & Robotic Agents
 
+- [Embodied RSI Lab](https://github.com/InfronAI/Embodied-RSI-Lab) — Tests vision-guided robot control in MuJoCo. `code`
 - [EmbodiedBench](https://arxiv.org/abs/2502.09560) — 1,128 tasks across EB-ALFRED / EB-Habitat / EB-Navigation / EB-Manipulation for MLLM agents. `paper` `code`
 - [VLABench](https://arxiv.org/abs/2412.18194) — 100 categories of long-horizon language-conditioned manipulation; tests VLAs + VLM/LLM workflows. `paper` `code`
 - [BEHAVIOR-1K](https://arxiv.org/abs/2403.09227) — 1,000 everyday human activities in OmniGibson with realistic physics. `paper` `code`
